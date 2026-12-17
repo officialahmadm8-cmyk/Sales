@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>موقع مبيعات</title>
+<meta name="claude:search" content="موقع مبيعات بسيط بألوان فاتحة يعرض المنتجات وأسعارها وبيانات التواصل. يتصفح الزائر المنتجات ويتواصل عبر الهاتف. تصميم نظيف ومنظم باللغة العربية.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root {
+  /* تخطيط: شريط علوي ثم بطل ثم شبكة منتجات ثم تذييل */
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --fg: #2d3440;
+  --muted: #6b7384;
+  --accent: #7fb5a6;
+  --accent-soft: #e6f2ee;
+  --line: #e7e5df;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Tahoma", "Segoe UI", "Arial", sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  background: var(--bg);
+  color: var(--fg);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+.wrap { max-width: 960px; margin: 0 auto; padding-block: 16px; }
+
+header {
+  display: flex; flex-wrap: wrap; gap: 12px;
+  align-items: center; justify-content: space-between;
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 14px; padding: 12px 16px;
+}
+.logo { font-weight: 700; font-size: 18px; color: var(--accent); }
+nav { display: flex; gap: 16px; flex-wrap: wrap; }
+nav a { color: var(--fg); text-decoration: none; font-size: 14px; }
+nav a:hover { color: var(--accent); }
+
+.hero {
+  margin-top: 16px; background: var(--accent-soft); border-radius: 18px;
+  padding: 40px 24px; text-align: center;
+}
+.hero h1 { margin: 0 0 10px; font-size: 28px; line-height: 1.4; text-wrap: balance; }
+.hero p { margin: 0 0 20px; color: var(--muted); }
+.btn {
+  display: inline-block; background: var(--accent); color: #fff;
+  padding: 10px 24px; border-radius: 10px; text-decoration: none; font-weight: 600;
+}
+
+h2 { font-size: 22px; margin: 36px 0 14px; text-align: center; }
+.grid {
+  display: grid; gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+.card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 14px; padding: 20px; min-width: 0;
+}
+.card .icon {
+  width: 44px; height: 44px; border-radius: 12px; background: var(--accent-soft);
+  display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 12px;
+}
+.card h3 { margin: 0 0 6px; font-size: 17px; }
+.card p { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+.price { font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+
+.contact {
+  margin-top: 36px; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 14px; padding: 24px; text-align: center;
+}
+.contact p { margin: 6px 0; }
+.phone { font-size: 18px; font-weight: 700; direction: ltr; display: inline-block; font-variant-numeric: tabular-nums; }
+
+footer {
+  margin-top: 36px; border-top: 1px solid var(--line); padding-block: 20px;
+  text-align: center; color: var(--muted); font-size: 13px;
+}
+footer div + div { margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">متجر المبيعات</div>
+    <nav>
+      <a href="#products">المنتجات</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>أفضل العروض بأسعار مناسبة</h1>
+    <p>تسوّق بسهولة واختر ما يناسبك من منتجاتنا المختارة</p>
+    <a class="btn" href="#products">تصفح المنتجات</a>
+  </section>
+
+  <h2 id="products">منتجاتنا</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🛍️</div>
+      <h3>منتج أول</h3>
+      <p>وصف مختصر للمنتج ومميزاته الأساسية.</p>
+      <div class="price">250 ج.م</div>
+    </div>
+    <div class="card">
+      <div class="icon">🎁</div>
+      <h3>منتج ثانٍ</h3>
+      <p>وصف مختصر للمنتج ومميزاته الأساسية.</p>
+      <div class="price">400 ج.م</div>
+    </div>
+    <div class="card">
+      <div class="icon">⭐</div>
+      <h3>منتج ثالث</h3>
+      <p>وصف مختصر للمنتج ومميزاته الأساسية.</p>
+      <div class="price">599 ج.م</div>
+    </div>
+  </div>
+
+  <section class="contact" id="contact">
+    <h2 style="margin-top:0">تواصل معنا</h2>
+    <p>للطلب والاستفسار اتصل بنا على الرقم:</p>
+    <p class="phone">01040676784</p>
+  </section>
+
+  <footer>
+    <div>صمم بواسطه احمد مصطفي احمد</div>
+    <div>17/12/2026</div>
+    <div class="phone" style="font-size:13px;font-weight:400">01040676784</div>
+  </footer>
+
+</div>
+</body>
+</html>
